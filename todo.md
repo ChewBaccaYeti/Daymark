@@ -2,13 +2,13 @@
 - cloning
 - CRA template npx
 - libs install
-- configuration 
+- configuration
 - component creation
 - tailwind custom styles
 - buttons and input logic
 - styling
 - manipulation with tasks
-- server to launch 
+- server to launch
 - backend logic: routes for endpoints, controllers for logic control
 - error handling by React-toastify
 - comments and documentation for launch instruction
