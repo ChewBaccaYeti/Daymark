@@ -1,0 +1,2 @@
+npm run lint
+CI=true npm test -- --watchAll=false --runInBand

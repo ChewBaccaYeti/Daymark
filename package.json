@@ -7,9 +7,11 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
+    "lint": "eslint src api controllers routes --ext .js,.jsx,.ts,.tsx --max-warnings=0",
     "eject": "react-scripts eject",
     "server": "nodemon api/server.js",
-    "full": "concurrently \"npm start\" \"npm run server\""
+    "full": "concurrently \"npm start\" \"npm run server\"",
+    "prepare": "node -e \"if (process.env.NODE_ENV !== 'production') require('child_process').execSync('husky', {stdio: 'inherit'})\""
   },
   "eslintConfig": {
     "extends": "react-app"
@@ -47,6 +49,7 @@
     "@types/react-dom": "^19.0.3",
     "autoprefixer": "^10.4.20",
     "concurrently": "^9.1.2",
+    "husky": "^9.1.7",
     "nodemon": "^3.1.9",
     "postcss": "^8.5.2",
     "ts-node": "^10.9.2",
